@@ -1,31 +1,33 @@
-# Hi, I'm Amir Reza Qavidel 👋
+# Hi, I'm Amir Qavidel
 
-**I build production systems with AI** — autonomous intelligence pipelines, AI video factories, local voice studios, trading algorithms and Android apps. Veterinarian & 8-year forex trader by background; builder by obsession. Everything below runs in production, not in a tutorial.
+**Doctor of Veterinary Medicine, forex trader, and multi-skilled builder.** I turn domain expertise into production systems with AI — agent tooling, AI video factories, trading algorithms, Android apps and games. I wanted to be an engineer; instead I became a veterinarian who builds like one.
 
-## 🚀 Featured AI systems
+Everything below is real, running work — not tutorials.
+
+## Featured
 
 | Project | What it is |
 |---|---|
-| **[ai-intelligence-briefing-system](https://github.com/arqvdl/ai-intelligence-briefing-system)** | Autonomous daily briefing pipeline: watches X/Polymarket/YouTube, filters for money-making signal, renders a Persian RTL PDF and delivers it to Telegram every morning. Plus an hourly paid-opportunity hunter. |
-| **[ai-video-shot-pipeline](https://github.com/arqvdl/ai-video-shot-pipeline)** | Shot-card production framework that turns stories into finished AI videos (Gemini + Flow) with only 3 human decision gates. |
-| **[persian-voice-narration-studio](https://github.com/arqvdl/persian-voice-narration-studio)** | Fully local Persian TTS studio (VoiceStudio/OmniVoice on CPU) + synthesized santur music bed. Zero cloud, zero subscription. |
-| **[telegram-ai-report-bots](https://github.com/arqvdl/telegram-ai-report-bots)** | The Telegram delivery layer: daily AI-trends PDF, 07:00 gold/silver market verdict, hourly gig alerts. |
+| **[muse-skills-library](https://github.com/arqvdl/muse-skills-library)** | 3,222 curated Muse agent skills organised by category and production lane, with a searchable index and invocation map. |
+| **[marble-music-studio-app](https://github.com/arqvdl/marble-music-studio-app)** ([live demo](https://arqvdl.github.io/marble-music-studio-app/)) | Physics-based marble music studio — piano-roll editing, 3D track modes, audio FX and 1080×1920 video export for YouTube Shorts. |
+| **[maz-face-studio-v2](https://github.com/arqvdl/maz-face-studio-v2)** ([live demo](https://arqvdl.github.io/maz-face-studio-v2/)) | Live face-control and animation studio — 2D mesh-warp head pose, gaze, brows and expression control in the browser. |
+| **[ict-institutional-suite-mt5](https://github.com/arqvdl/ict-institutional-suite-mt5)** | Multi-timeframe ICT institutional engine for MT5 — Silver Bullet, Unicorn, Turtle Soup and market-structure alerts, from 8 years of live trading. |
+| **[rdm-android-download-manager](https://github.com/arqvdl/rdm-android-download-manager)** | Minimal black-and-white Android download manager — multi-connection engine and Shizuku-powered scheduled mobile-data control. |
+| **[solo-driving-pro](https://github.com/arqvdl/solo-driving-pro)** | Endless driving game in Godot 4 — real 3D assets, traffic AI, garage and upgrade economy. |
 
-## 📈 Trading systems (MQL5)
-- **[ict-institutional-suite-mt5](https://github.com/arqvdl/ict-institutional-suite-mt5)** — Silver Bullet, Unicorn, Turtle Soup & MMXM with MTF confluence scoring
-- **[abdi-price-action-advisor-mt5](https://github.com/arqvdl/abdi-price-action-advisor-mt5)** — modular Brooks/Abdi price-action engines + on-chart dashboard
-- **[ict-turtle-soup-indicator-mt5](https://github.com/arqvdl/ict-turtle-soup-indicator-mt5)** — closed-bar liquidity-sweep indicator, Killzones, MTF levels
+## Also in production
 
-## 📱 Apps, games & 3D
-- **[rdm-android-download-manager](https://github.com/arqvdl/rdm-android-download-manager)** — minimal Android download manager, Shizuku-powered scheduled data control
-- **[solo-driving-pro](https://github.com/arqvdl/solo-driving-pro)** — Godot 4 driving game, 72 real 3D assets, upgrade economy
-- **[kawaken-softness-lab-blender](https://github.com/arqvdl/kawaken-softness-lab-blender)** — Blender soft-body physics lab on Google Colab
+- **[ai-intelligence-briefing-system](https://github.com/arqvdl/ai-intelligence-briefing-system)** — autonomous daily briefing pipeline (X / Polymarket / YouTube → Persian RTL PDF → Telegram), plus an hourly paid-opportunity hunter.
+- **[ai-video-shot-pipeline](https://github.com/arqvdl/ai-video-shot-pipeline)** — shot-card production framework that turns stories into finished AI videos with only three human decision gates.
+- **[persian-voice-narration-studio](https://github.com/arqvdl/persian-voice-narration-studio)** — fully local Persian TTS studio on CPU, zero cloud, zero subscription.
+- **[telegram-ai-report-bots](https://github.com/arqvdl/telegram-ai-report-bots)** — production Telegram bots: daily AI-trends briefings and a 07:00 gold/silver market verdict.
+- **[abdi-price-action-advisor-mt5](https://github.com/arqvdl/abdi-price-action-advisor-mt5)** and **[ict-turtle-soup-indicator-mt5](https://github.com/arqvdl/ict-turtle-soup-indicator-mt5)** — modular price-action and liquidity-sweep engines for MetaTrader 5.
+- **[kawaken-softness-lab](https://github.com/arqvdl/kawaken-softness-lab)** — Blender soft-body physics lab that runs on Google Colab.
 
-## 🎯 What I'll build with Grok
-My briefing system currently reads X through a mirror workaround. With **Grok API + live X search** it becomes native: real-time signal, thread-level reasoning, and Grok Build maintaining the pipeline — and **Grok Imagine** slots into the video pipeline as the starting-frame engine. One stack replacing three workarounds.
+## How I work
 
-## 🛠 Stack
-`Python` · `MQL5` · `Kotlin/Android` · `Godot` · `Blender bpy` · `Telegram Bot API` · `LLM pipelines` · `Google Flow / Gemini` · `VoiceStudio`
+I run an agent-assisted production workflow: I set the strategy, quality gates and final approval; AI agents (Muse, Copilot) execute inside those gates — shot cards, character-consistency locks, QC before anything ships. The skills library above is the operating system behind it.
 
----
-📫 Open to collaboration on AI automation, video systems and trading tools.
+**Portfolio:** https://unqteen.cv/Amir/ · **YouTube:** [@Lofip](https://www.youtube.com/@Lofip) · **X:** [@RXTRZ](https://x.com/RXTRZ)
+
+Open to remote work where veterinary depth, trading experience and AI production speed compound — content systems, trading tooling, and agent workflows.
